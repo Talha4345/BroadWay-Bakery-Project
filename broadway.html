@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Broadway Bakery | Fresh Cakes & Pastries</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <a href="#" class="logo"><i class="fas fa-bread-slice"></i> Broadway Bakery</a>
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#shop">Our Shop</a>
+            <a href="#about">About</a>
+            <a href="#review">Reviews</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <div class="icons">
+            <div id="cart-btn" class="fas fa-shopping-cart">
+                <span id="cart-count">0</span>
+            </div>
+            <div id="menu-btn" class="fas fa-bars"></div>
+        </div>
+    </header>
+
+    <div class="cart-container">
+        <h2>Your Cart</h2>
+        <div id="cart-items">
+            <p class="empty-msg">Your cart is empty.</p>
+        </div>
+        <div class="cart-total">
+            <h3>Total: $<span id="total-price">0.00</span></h3>
+        </div>
+        <button class="btn checkout-btn" onclick="alert('Proceeding to Checkout Demo!')">Checkout Now</button>
+        <div id="close-cart" class="fas fa-times"></div>
+    </div>
+
+    <section class="home" id="home">
+        <div class="content">
+            <h3>Freshly Baked Every Day</h3>
+            <p>Experience the rich taste of premium chocolate and artisanal pastries. Up to 50% off on our signature cakes this week!</p>
+            <a href="#shop" class="btn">Shop Now</a>
+        </div>
+    </section>
+
+    <section class="shop" id="shop">
+        <h1 class="heading"> Our <span>Shop</span> </h1>
+        <div class="box-container">
+            <div class="box">
+                <span class="discount">-20%</span>
+                <div class="image">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Chocolate Cake">
+                    <div class="icons">
+                        <a href="#" class="fas fa-heart"></a>
+                        <a href="#" class="cart-btn" onclick="addToCart('Dark Chocolate Cake', 15.99)">Add to Cart</a>
+                        <a href="#" class="fas fa-share"></a>
+                    </div>
+                </div>
+                <div class="content">
+                    <h3>Dark Chocolate Cake</h3>
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <div class="price"> $15.99 <span>$20.99</span> </div>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="image">
+                    <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Strawberry Cake">
+                    <div class="icons">
+                        <a href="#" class="fas fa-heart"></a>
+                        <a href="#" class="cart-btn" onclick="addToCart('Strawberry Bliss', 12.99)">Add to Cart</a>
+                        <a href="#" class="fas fa-share"></a>
+                    </div>
+                </div>
+                <div class="content">
+                    <h3>Strawberry Bliss</h3>
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <div class="price"> $12.99 </div>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="image">
+                    <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476d?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Brownie">
+                    <div class="icons">
+                        <a href="#" class="fas fa-heart"></a>
+                        <a href="#" class="cart-btn" onclick="addToCart('Fudge Brownie', 5.99)">Add to Cart</a>
+                        <a href="#" class="fas fa-share"></a>
+                    </div>
+                </div>
+                <div class="content">
+                    <h3>Fudge Brownie</h3>
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                    </div>
+                    <div class="price"> $5.99 <span>$8.99</span> </div>
+                </div>
+            </div>
+             <div class="box">
+                <span class="discount">-10%</span>
+                <div class="image">
+                    <img src="https://images.unsplash.com/photo-1621303837174-89787a7d4729?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Cupcake">
+                    <div class="icons">
+                        <a href="#" class="fas fa-heart"></a>
+                        <a href="#" class="cart-btn" onclick="addToCart('Creamy Cupcake', 3.99)">Add to Cart</a>
+                        <a href="#" class="fas fa-share"></a>
+                    </div>
+                </div>
+                <div class="content">
+                    <h3>Creamy Cupcake</h3>
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <div class="price"> $3.99 <span>$4.50</span> </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h1 class="heading"> <span>About</span> Us </h1>
+        <div class="row">
+            <div class="image">
+                <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Baker">
+            </div>
+            <div class="content">
+                <h3>We Bake With Passion</h3>
+                <p>Welcome to Broadway Bakery. Since 1995, we have been serving the finest cakes and pastries in town. Our secret ingredient is love and premium quality cocoa.</p>
+                <p>We ensure every bite takes you on a journey of sweetness and delight.</p>
+                <a href="#" class="btn">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h1 class="heading"> <span>Contact</span> Us </h1>
+        <div class="row">
+            <form action="">
+                <input type="text" placeholder="Name" class="box">
+                <input type="email" placeholder="Email" class="box">
+                <input type="number" placeholder="Phone" class="box">
+                <textarea class="box" placeholder="Message" id="" cols="30" rows="10"></textarea>
+                <input type="submit" value="Send Message" class="btn">
+            </form>
+            <div class="map">
+               <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3319.467885746864!2d73.0534573!3d33.6844222!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38dfbf9087560737%3A0xb363c3286395349f!2sIslamabad%2C%20Islamabad%20Capital%20Territory%2C%20Pakistan!5e0!3m2!1sen!2s!4v1642927238914!5m2!1sen!2s" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <section class="footer">
+        <div class="box-container">
+            <div class="box">
+                <h3>Quick Links</h3>
+                <a href="#home"> <i class="fas fa-arrow-right"></i> Home</a>
+                <a href="#shop"> <i class="fas fa-arrow-right"></i> Shop</a>
+                <a href="#about"> <i class="fas fa-arrow-right"></i> About</a>
+                <a href="#review"> <i class="fas fa-arrow-right"></i> Review</a>
+            </div>
+            <div class="box">
+                <h3>Contact Info</h3>
+                <a href="#"> <i class="fas fa-phone"></i> +123-456-7890 </a>
+                <a href="#"> <i class="fas fa-envelope"></i> info@broadway.com </a>
+                <a href="#"> <i class="fas fa-map-marker-alt"></i> Rawalpindi, Pakistan </a>
+            </div>
+        </div>
+        <div class="credit"> Created by <span>Web Designer</span> | All rights reserved </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
